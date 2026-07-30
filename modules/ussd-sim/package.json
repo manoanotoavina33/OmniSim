@@ -1,0 +1,7 @@
+{
+  "name": "ussd-sim",
+  "version": "1.0.0",
+  "description": "Module natif Expo : liste des SIM, détection opérateur et envoi USSD ciblé par SIM (Android uniquement).",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

@@ -1,0 +1,50 @@
+{
+  "AIRTEL": {
+    "displayName": "Airtel",
+    "color": "#E60000",
+    "ussd": {
+      "checkBalance": "*140#",
+      "rechargeCardPrefix": "*130*{code}#",
+      "buyCreditMobileMoney": "*150*1*1*{amount}*{pin}#",
+      "transfer": "*150*1*2*{recipient}*{amount}*{pin}#",
+      "withdraw": "*150*1*3*{agentCode}*{amount}*{pin}#",
+      "loanCredit": "*141#"
+    }
+  },
+  "ORANGE": {
+    "displayName": "Orange",
+    "color": "#FF6600",
+    "ussd": {
+      "checkBalance": "*144#",
+      "rechargeCardPrefix": "*111*{code}#",
+      "buyCreditMobileMoney": "#144*1*{amount}*{pin}#",
+      "transfer": "#144*2*{recipient}*{amount}*{pin}#",
+      "withdraw": "#144*3*{agentCode}*{amount}*{pin}#",
+      "loanCredit": "*144*4#"
+    }
+  },
+  "YAS": {
+    "displayName": "Yas",
+    "color": "#FFCC00",
+    "ussd": {
+      "checkBalance": "*133#",
+      "rechargeCardPrefix": "*134*{code}#",
+      "buyCreditMobileMoney": "*150*00*1*{amount}*{pin}#",
+      "transfer": "*150*00*2*{recipient}*{amount}*{pin}#",
+      "withdraw": "*150*00*3*{agentCode}*{amount}*{pin}#",
+      "loanCredit": "*150*90#"
+    }
+  },
+  "HALOTEL": {
+    "displayName": "Halotel",
+    "color": "#00A651",
+    "ussd": {
+      "checkBalance": "*140#",
+      "rechargeCardPrefix": "*146*{code}#",
+      "buyCreditMobileMoney": "*150*1*{amount}*{pin}#",
+      "transfer": "*150*2*{recipient}*{amount}*{pin}#",
+      "withdraw": "*150*3*{agentCode}*{amount}*{pin}#",
+      "loanCredit": "*140*4#"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "common": {
+    "confirm": "Manamarina",
+    "cancel": "Hanafoana",
+    "back": "Miverina",
+    "next": "Manaraka",
+    "loading": "Miandry..."
+  },
+  "sim": {
+    "selectTitle": "Safidio ny SIM",
+    "sim1": "SIM 1",
+    "sim2": "SIM 2",
+    "detecting": "Mitady ny operateur...",
+    "operatorDetected": "Operateur hita: {{operator}}",
+    "confirmOperator": "Marina ve izany?",
+    "manualSelect": "Safidy operateur manokana"
+  },
+  "home": {
+    "buyCredit": "Mividy crédit",
+    "checkBalance": "Jereo ny solde",
+    "transferMoney": "Mandefa vola",
+    "borrowCredit": "Misambotra crédit",
+    "withdrawCash": "Maka vola (Cash Point)",
+    "history": "Tantara",
+    "settings": "Fikirakirana"
+  },
+  "buyCredit": {
+    "title": "Mividy crédit",
+    "byCard": "Amin'ny carte grattée",
+    "byMobileMoney": "Amin'ny Mobile Money",
+    "enterCode": "Ampidiro ny nomerao 14",
+    "scanCode": "Scan-ao ny carte",
+    "submit": "Alefaso",
+    "reviewTitle": "Famintinana ny fifampiraharahana"
+  },
+  "loan": {
+    "title": "Fisamborana crédit",
+    "checkingStatus": "Mijery raha misy sambotra tsy voaloa...",
+    "blockedTitle": "Misy sambotra mbola tsy voaloa",
+    "blockedMessage": "Manana sambotra {{amount}} tsy voaloa ianao. Aloavy izany alohan'ny hangatahana vaovao.",
+    "available": "Azo atao ny misambotra"
+  },
+  "security": {
+    "enterPin": "Ampidiro ny kaody PIN",
+    "setupPin": "Mametraha kaody PIN",
+    "wrongPin": "Kaody PIN diso"
+  },
+  "alerts": {
+    "lowBalanceTitle": "Solde ambany",
+    "lowBalanceMessage": "Ambany noho {{threshold}} ny solde-nao."
+  }
+}

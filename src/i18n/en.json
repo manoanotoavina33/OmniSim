@@ -1,0 +1,52 @@
+{
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "loading": "Loading..."
+  },
+  "sim": {
+    "selectTitle": "Choose your SIM",
+    "sim1": "SIM 1",
+    "sim2": "SIM 2",
+    "detecting": "Detecting operator...",
+    "operatorDetected": "Detected operator: {{operator}}",
+    "confirmOperator": "Is this correct?",
+    "manualSelect": "Select operator manually"
+  },
+  "home": {
+    "buyCredit": "Buy credit",
+    "checkBalance": "Check balance",
+    "transferMoney": "Transfer money",
+    "borrowCredit": "Borrow credit",
+    "withdrawCash": "Cash point withdrawal",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "buyCredit": {
+    "title": "Buy credit",
+    "byCard": "By scratch card",
+    "byMobileMoney": "By Mobile Money",
+    "enterCode": "Enter the 14 digits",
+    "scanCode": "Scan the card",
+    "submit": "Submit",
+    "reviewTitle": "Transaction summary"
+  },
+  "loan": {
+    "title": "Credit loan",
+    "checkingStatus": "Checking existing loan status...",
+    "blockedTitle": "Loan already active",
+    "blockedMessage": "You have an unpaid loan of {{amount}}. Repay it before requesting a new one.",
+    "available": "Loan available"
+  },
+  "security": {
+    "enterPin": "Enter your PIN code",
+    "setupPin": "Set up a PIN code",
+    "wrongPin": "Incorrect PIN"
+  },
+  "alerts": {
+    "lowBalanceTitle": "Low balance",
+    "lowBalanceMessage": "Your balance is below {{threshold}}."
+  }
+}

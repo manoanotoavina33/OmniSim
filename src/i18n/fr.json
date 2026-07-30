@@ -1,0 +1,52 @@
+{
+  "common": {
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "next": "Suivant",
+    "loading": "Chargement..."
+  },
+  "sim": {
+    "selectTitle": "Choisissez votre SIM",
+    "sim1": "SIM 1",
+    "sim2": "SIM 2",
+    "detecting": "Détection de l'opérateur...",
+    "operatorDetected": "Opérateur détecté : {{operator}}",
+    "confirmOperator": "Est-ce correct ?",
+    "manualSelect": "Sélection manuelle de l'opérateur"
+  },
+  "home": {
+    "buyCredit": "Acheter du crédit",
+    "checkBalance": "Vérifier le solde",
+    "transferMoney": "Transférer de l'argent",
+    "borrowCredit": "Emprunter du crédit",
+    "withdrawCash": "Retrait Cash Point",
+    "history": "Historique",
+    "settings": "Réglages"
+  },
+  "buyCredit": {
+    "title": "Acheter du crédit",
+    "byCard": "Par carte à gratter",
+    "byMobileMoney": "Par Mobile Money",
+    "enterCode": "Entrez les 14 chiffres",
+    "scanCode": "Scanner la carte",
+    "submit": "Entrer",
+    "reviewTitle": "Résumé de la transaction"
+  },
+  "loan": {
+    "title": "Emprunt de crédit",
+    "checkingStatus": "Vérification d'un emprunt en cours...",
+    "blockedTitle": "Emprunt déjà en cours",
+    "blockedMessage": "Vous avez un emprunt non remboursé de {{amount}}. Remboursez-le avant d'en demander un nouveau.",
+    "available": "Emprunt disponible"
+  },
+  "security": {
+    "enterPin": "Entrez votre code PIN",
+    "setupPin": "Configurez un code PIN",
+    "wrongPin": "Code PIN incorrect"
+  },
+  "alerts": {
+    "lowBalanceTitle": "Solde bas",
+    "lowBalanceMessage": "Votre solde est inférieur à {{threshold}}."
+  }
+}
